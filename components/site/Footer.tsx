@@ -93,6 +93,7 @@ export default function Footer({ data }: { data?: any }) {
                         <li><Link href="/berita" className="hover:text-gold transition-colors">Berita & Kegiatan</Link></li>
                         <li><Link href="/galeri" className="hover:text-gold transition-colors">Galeri Kegiatan</Link></li>
                         <li><Link href="/kontak" className="hover:text-gold transition-colors">Kontak</Link></li>
+                        <li><Link href="https://erapor.smk-khawahabmuhsin.sch.id/" className="hover:text-gold transition-colors">E-Raport</Link></li>
                     </ul>
                 </div>
 
